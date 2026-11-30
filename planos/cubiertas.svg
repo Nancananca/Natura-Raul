@@ -1,7 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="-1.6 -1.6 10.7 17.45" width="428" height="698" font-family="Manrope, Arial, sans-serif"><rect x="-1.6" y="-1.6" width="10.7" height="17.45" fill="#fff"/>
-<defs><pattern id="rc" width="0.25" height="0.25" patternUnits="userSpaceOnUse" patternTransform="rotate(45)"><path d="M0 0V.25" stroke="#b9b7ad" stroke-width=".035"/></pattern></defs>
-<rect x="0" y="4.5" width="7.5" height="9.75" fill="#f1f0ea" stroke="#12130f" stroke-width=".05"/>
-
-<text x="3.75" y="9.455" text-anchor="middle" font-size=".24" fill="#55564f">CUBIERTA +6,00</text>
-<rect x="0" y="0" width="7.5" height="4.5" fill="url(#rc)" stroke="#12130f" stroke-width=".04"/><text x="3.75" y="2.33" text-anchor="middle" font-size=".24" fill="#12130f" font-weight="700">TERRAZA 33,75 m²</text>
-</svg>
