@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1080 1920" width="1080" height="1920">
+<defs><style>@font-face{font-family:Clash;src:url(../assets/ClashGrotesk-Medium.otf)}@font-face{font-family:Manrope;src:url(../assets/Manrope-Variable.ttf)}.d{font-family:Clash,Arial,sans-serif;font-weight:500;letter-spacing:-2px}.m{font-family:Manrope,Arial,sans-serif;letter-spacing:3px;text-transform:uppercase}</style>
+<linearGradient id="v" x1="0" y1="0" x2="0" y2="1"><stop offset=".45" stop-color="#0c0d0a" stop-opacity="0"/><stop offset="1" stop-color="#0c0d0a" stop-opacity=".88"/></linearGradient></defs>
+<image href="../img/opcion1-exterior-calle.png" x="0" y="0" width="1080" height="1920" preserveAspectRatio="xMidYMid slice"/><rect width="1080" height="1920" fill="url(#v)"/>
+<image href="../assets/nanca-white.svg" x="64" y="64" width="190" height="38"/><text class="m" x="1016" y="92" text-anchor="end" font-size="20" fill="#dfff57">N·N03</text>
+<text class="d" x="64" y="1620" font-size="96" fill="#ecebe4">Natura 130</text>
+<text class="m" x="64" y="1680" font-size="22" fill="#ecebe4" opacity=".85">La luz, hacia el sur.</text>
+<line x1="64" y1="1720" x2="1016" y2="1720" stroke="#ecebe4" stroke-opacity=".35"/>
+<text class="d" x="64" y="1800" font-size="64" fill="#dfff57">192 m²</text><text class="m" x="64" y="1836" font-size="18" fill="#ecebe4">construidos</text>
+<text class="d" x="540" y="1800" font-size="64" fill="#ecebe4">4 · 3</text><text class="m" x="540" y="1836" font-size="18" fill="#ecebe4">dormitorios · baños</text>
+<text class="m" x="64" y="1886" font-size="14" fill="#ecebe4" opacity=".6">Diseño Nanca · Tecnología CUEVA · VILLAMAYOR · Imagen de intención</text></svg>
